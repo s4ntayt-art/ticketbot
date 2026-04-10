@@ -1,0 +1,14 @@
+{
+  "name": "ticket-bot",
+  "version": "1.0.0",
+  "description": "Full-featured Discord Ticket Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^17.4.1"
+  }
+}
